@@ -16,6 +16,6 @@ UI/UX design · Graphic design · Figma · Canva · C++ · Python · HTML · CSS
 ## Currently learning
 Google UX Design Professional Certificate
 
-📫 Portfolio: [[[add link](https://canva.link/wc3ax4ub802nitk)]]
+📫 Portfolio: [[[Design Portfolio](https://canva.link/wc3ax4ub802nitk)]]
 
 

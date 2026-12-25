@@ -1,6 +1,6 @@
-## Hi there 👋
+## Hi there 
 
-<!--# Hi, I'm Irza Mudasir 👋
+# Hi, I'm Irza Mudasir 
 
 Second-year CIS student at NED University who loves designing interfaces that are clear, purposeful and easy to use. Colour palettes are my favourite part.
 
